@@ -360,7 +360,7 @@ function initCurrentYear() {
   yearEl.textContent = new Date().getFullYear();
 }
 
-document.querySelectorAll('.project-card, .skill-card, .certification-card').forEach(card => {
+document.querySelectorAll('.project-card, .skill-card, .cert-track').forEach(card => {
   card.addEventListener('pointermove', e => {
     const r = card.getBoundingClientRect();
     card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
