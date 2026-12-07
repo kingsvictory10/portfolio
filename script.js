@@ -342,8 +342,8 @@ function initFaviconSwitcher() {
   const favicon = document.getElementById('favicon');
   if (!favicon) return;
 
-  const ACTIVE_ICON = 'favicon.svg';
-  const INACTIVE_ICON = 'favicon-inactive.svg';
+  const ACTIVE_ICON = 'favicon/favicon.svg';
+  const INACTIVE_ICON = 'favicon/favicon-inactive.svg';
 
   document.addEventListener('visibilitychange', () => {
     favicon.href =
