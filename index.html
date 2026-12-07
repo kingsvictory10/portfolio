@@ -8,7 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" id="favicon" />
+  <link rel="icon" id="favicon" type="image/svg+xml" href="favicon/favicon.svg" />
+  <link rel="icon" href="favicon/favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
   <meta property="og:type" content="website">
   <meta property="og:title" content="Vítor Barbosa | Desenvolvedor Júnior">
@@ -360,19 +362,19 @@
         <div class="skills__grid">
           <div class="skill-card">
             <div class="skill-card__icon">
-              <img src="https://cdn.simpleicons.org/python/3776AB" alt="Ícone do Python" loading="lazy" />
+              <img src="assets/skills/python.svg" alt="Ícone do Python" loading="lazy" />
             </div>
             <h3 class="skill-card__title">Python</h3>
           </div>
           <div class="skill-card">
             <div class="skill-card__icon">
-              <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="Ícone do JavaScript" loading="lazy" />
+              <img src="assets/skills/javascript.svg" alt="Ícone do JavaScript" loading="lazy" />
             </div>
             <h3 class="skill-card__title">JavaScript</h3>
           </div>
           <div class="skill-card">
             <div class="skill-card__icon">
-              <img src="https://cdn.simpleicons.org/git/F05032" alt="Logo do Git" loading="lazy" />
+              <img src="assets/skills/git.svg" alt="Logo do Git" loading="lazy" />
             </div>
             <h3 class="skill-card__title">Git</h3>
           </div>
@@ -381,48 +383,52 @@
             <h3 class="skill-card__title">Prompt Engineering</h3>
           </div>
           <div class="skill-card">
-            <div class="skill-card__icon">AI</div>
-            <h3 class="skill-card__title">Generative AI</h3>
-          </div>
-          <div class="skill-card">
-            <div class="skill-card__icon">SCR</div>
+            <div class="skill-card__icon">
+              <img src="assets/skills/scrum.svg" alt="Ícone do Scrum" loading="lazy" />
+            </div>
             <h3 class="skill-card__title">Scrum</h3>
           </div>
           <div class="skill-card">
             <div class="skill-card__icon">
-              <img src="https://cdn.simpleicons.org/html5/E34F26" alt="Ícone do HTML5" loading="lazy" />
+              <img src="assets/skills/html5.svg" alt="Ícone do HTML5" loading="lazy" />
             </div>
             <h3 class="skill-card__title">HTML</h3>
           </div>
           <div class="skill-card">
             <div class="skill-card__icon">
-              <img src="https://cdn.simpleicons.org/css/1572B6" alt="Ícone do CSS3" loading="lazy" />
+              <img src="assets/skills/css3.svg" alt="Ícone do CSS3" loading="lazy" />
             </div>
             <h3 class="skill-card__title">CSS</h3>
           </div>
           <div class="skill-card">
             <div class="skill-card__icon">
-              <img src="https://cdn.simpleicons.org/linux/ffffff" alt="Ícone do Linux" loading="lazy" />
+              <img src="assets/skills/linux.svg" alt="Ícone do Linux" loading="lazy" />
             </div>
             <h3 class="skill-card__title">Linux</h3>
           </div>
           <div class="skill-card">
             <div class="skill-card__icon">
-              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent)" role="img" aria-label="Ícone de mapa do QGIS">
-                <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/>
-                <circle cx="12" cy="10" r="2.5"/>
-              </svg>
+              <img src="assets/skills/qgis.svg" alt="Logo do QGIS" loading="lazy" />
             </div>
             <h3 class="skill-card__title">QGIS</h3>
           </div>
-
           <div class="skill-card">
             <div class="skill-card__icon">
-              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent)" role="img" aria-label="Ícone de gota do GisWater">
-                <path d="M12 2.8s6 6.1 6 10.3a6 6 0 0 1-12 0C6 8.9 12 2.8 12 2.8z"/>
-              </svg>
+              <img src="assets/skills/giswater.png" alt="Logo do GisWater" loading="lazy" />
             </div>
             <h3 class="skill-card__title">GisWater</h3>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <img src="assets/skills/cursor.svg" alt="Logo do Cursor" loading="lazy" />
+            </div>
+            <h3 class="skill-card__title">Cursor</h3>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <img src="assets/skills/claude.svg" alt="Logo do Claude" loading="lazy" />
+            </div>
+            <h3 class="skill-card__title">Claude</h3>
           </div>
         </div>
       </div>
@@ -434,54 +440,75 @@
         <h2 class="section__title">Minhas <span>Certificações</span></h2>
         <p class="section__subtitle">Cursos e certificados que venho concluindo ao longo da jornada</p>
 
-        <div class="certifications__grid">
-          <article class="certification-card">
-            <h3 class="certification-card__title">Scrum Fundamentals Certified (SFC&trade;)</h3>
-            <p class="certification-card__issuer">SCRUMstudy</p>
-            <a href="certificados/scrum.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-          </article>
+        <div class="cert-tracks">
+          <div class="cert-track">
+            <p class="cert-track__label">// Fundamentos</p>
+            <p class="cert-track__desc">Base de engenharia de software</p>
+            <ul class="cert-track__list">
+              <li>
+                <a class="cert-item" href="certificados/ada-git.pdf" target="_blank" rel="noopener noreferrer">
+                  <span><span class="cert-item__name">Git e Versionamento</span><span class="cert-item__issuer">ADA Tech</span></span>
+                  <span class="cert-item__arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a class="cert-item" href="certificados/algoritmos.pdf" target="_blank" rel="noopener noreferrer">
+                  <span><span class="cert-item__name">Algoritmos e Lógica de Programação</span><span class="cert-item__issuer">ADA Tech</span></span>
+                  <span class="cert-item__arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a class="cert-item" href="certificados/ada-banco-de-dados.pdf" target="_blank" rel="noopener noreferrer">
+                  <span><span class="cert-item__name">Banco de Dados</span><span class="cert-item__issuer">ADA Tech</span></span>
+                  <span class="cert-item__arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
 
-          <article class="certification-card">
-            <h3 class="certification-card__title">GenAI Essentials</h3>
-            <p class="certification-card__issuer">Mate Academy</p>
-            <a href="certificados/genai.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-          </article>
+          <div class="cert-track">
+            <p class="cert-track__label">// IA &amp; Prompting</p>
+            <p class="cert-track__desc">Como uso IA para produzir mais</p>
+            <ul class="cert-track__list">
+              <li>
+                <a class="cert-item" href="certificados/genai.pdf" target="_blank" rel="noopener noreferrer">
+                  <span><span class="cert-item__name">GenAI Essentials</span><span class="cert-item__issuer">Mate Academy</span></span>
+                  <span class="cert-item__arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a class="cert-item" href="certificados/cursor-python.pdf" target="_blank" rel="noopener noreferrer">
+                  <span><span class="cert-item__name">Cursor com Python</span><span class="cert-item__issuer">Santander Open Academy</span></span>
+                  <span class="cert-item__arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a class="cert-item" href="certificados/responsible-prompting.pdf" target="_blank" rel="noopener noreferrer">
+                  <span><span class="cert-item__name">Responsible Prompting</span><span class="cert-item__issuer">Santander Open Academy</span></span>
+                  <span class="cert-item__arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
 
-          <article class="certification-card">
-            <h3 class="certification-card__title">Hackathon SEBRAE 2026</h3>
-            <p class="certification-card__issuer">SEBRAE</p>
-            <a href="certificados/hackathon.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-          </article>
-
-          <article class="certification-card">
-            <h3 class="certification-card__title">Cursor com Python</h3>
-            <p class="certification-card__issuer">Santander Open Academy</p>
-            <a href="certificados/cursor-python.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-          </article>
-
-          <article class="certification-card">
-            <h3 class="certification-card__title">Responsible Prompting</h3>
-            <p class="certification-card__issuer">Santander Open Academy</p>
-            <a href="certificados/responsible-prompting.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-          </article>
-
-          <article class="certification-card">
-            <h3 class="certification-card__title">Git e Versionamento</h3>
-            <p class="certification-card__issuer">ADA Tech</p>
-            <a href="certificados/ada-git.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-          </article>
-
-          <article class="certification-card">
-            <h3 class="certification-card__title">Algoritmos e Lógica de Programação</h3>
-            <p class="certification-card__issuer">ADA Tech</p>
-            <a href="certificados/algoritmos.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-          </article>
-
-          <article class="certification-card">
-            <h3 class="certification-card__title">Banco de Dados</h3>
-            <p class="certification-card__issuer">ADA Tech</p>
-            <a href="certificados/ada-banco-de-dados.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Ver certificado</a>
-          </article>
+          <div class="cert-track">
+            <p class="cert-track__label">// Prática &amp; Gestão</p>
+            <p class="cert-track__desc">Entrega em equipe</p>
+            <ul class="cert-track__list">
+              <li>
+                <a class="cert-item" href="certificados/hackathon.pdf" target="_blank" rel="noopener noreferrer">
+                  <span><span class="cert-item__name">Hackathon SEBRAE 2026</span><span class="cert-item__issuer">SEBRAE</span></span>
+                  <span class="cert-item__arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a class="cert-item" href="certificados/scrum.pdf" target="_blank" rel="noopener noreferrer">
+                  <span><span class="cert-item__name">Scrum Fundamentals Certified (SFC&trade;)</span><span class="cert-item__issuer">SCRUMstudy</span></span>
+                  <span class="cert-item__arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>

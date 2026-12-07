@@ -342,8 +342,8 @@ function initFaviconSwitcher() {
   const favicon = document.getElementById('favicon');
   if (!favicon) return;
 
-  const ACTIVE_ICON = 'favicon.svg';
-  const INACTIVE_ICON = 'favicon-inactive.svg';
+  const ACTIVE_ICON = 'favicon/favicon.svg';
+  const INACTIVE_ICON = 'favicon/favicon-inactive.svg';
 
   document.addEventListener('visibilitychange', () => {
     favicon.href =
@@ -360,7 +360,7 @@ function initCurrentYear() {
   yearEl.textContent = new Date().getFullYear();
 }
 
-document.querySelectorAll('.project-card, .skill-card, .certification-card').forEach(card => {
+document.querySelectorAll('.project-card, .skill-card, .cert-track').forEach(card => {
   card.addEventListener('pointermove', e => {
     const r = card.getBoundingClientRect();
     card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
