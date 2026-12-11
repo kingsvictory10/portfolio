@@ -1172,3 +1172,47 @@ body.modal-open {
 @media (max-width: 900px) {
   .cert-tracks { grid-template-columns: 1fr; }
 }
+/* ===== Mobile: habilidades em grade compacta ===== */
+@media (max-width: 600px) {
+  .skills__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .skill-card {
+    padding: 14px 6px;
+    gap: 8px;
+    justify-content: flex-start;
+  }
+  .skill-card__icon {
+    min-height: 32px;
+    height: 32px;
+    font-size: 1.3rem;
+  }
+  .skill-card__icon img {
+    width: 30px;
+    height: 30px;
+  }
+  .skill-card__title {
+    font-size: 0.78rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Telas muito estreitas (< 360px): volta para 2 colunas */
+@media (max-width: 359px) {
+  .skills__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== Mobile: links dos cards de projeto sem quebrar texto ===== */
+@media (max-width: 480px) {
+  .project-card__links {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+  .project-card__links .link {
+    white-space: nowrap;
+  }
+}
